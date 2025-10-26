@@ -1,0 +1,10 @@
+# IDEA LOGGER Requirements
+# This project uses only Python standard library modules
+# No external packages required
+
+# Python version: 3.6+
+# Required modules (built-in):
+# - csv
+# - os
+# - datetime
+# - typing 
